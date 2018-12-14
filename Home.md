@@ -1,4 +1,4 @@
 # OJS Wiki
 
-[Browser](a)
+[Browser](Browser)
 [Node.JS](b)
