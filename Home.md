@@ -21,13 +21,14 @@ ws.onopen = async function () {
 ws.onmessage = function (data) {
   msg = data.data;
   OJS.chat.recvModifier(msg);
+  OJS.util.messageHandler(msg);
 }
 
 ```
 
 Let's try to read this code.
 
-In the beginning of code we are making WS request with Origin header. After that we installing OJS and on open we connecting to world, setting nick and using BotContoller.
+In the beginning of code we are making WS request with Origin header. After that we installing OJS and on open we connecting to world, setting nick and using BotContoller, handling messages.
 
 # Installation
 
@@ -236,6 +237,16 @@ You can place pixels. *(tileXY)*
 OJS.world.setPixel(0, 0, [0,0,0]);
 ```
 
+### OJS.WORLD.SETCHUNK(X,Y,RGB)
+
+You can set chunks. (You need to be admin for that)
+
+*Example:*
+
+```js
+OJS.world.setChunk(0,0,[0,0,0])
+```
+
 ### OJS.WORLD.SETCOLOR(COLOR)
 
 Choose the selected color of bot!
@@ -272,7 +283,15 @@ OJS.world.setTool(4);
 
 ## OJS.PLAYER
 
-Values here is not stable, and can be not be accurate.
+Player values.
+
+### OJS.PLAYER.ID
+
+Returns ID of bot.
+
+### OJS.PLAYER.RANK
+
+Returns Rank of bot.
 
 ### OJS.PLAYER.X
 
@@ -329,6 +348,19 @@ Every verification-keys here.
 ### OJS.OPTIONS.OPCODE.SERVER
 
 Returns OpCodes.
+
+## OJS.UTIL.MESSAGEHANDLER(data)
+
+One of most important functions. You need to paste it in `on_message` event.
+
+*Example:*
+
+```js
+ws.onmessage = function(data) {
+OJS.chat.recvModifier(data.data)
+OJS.util.messageHandler(data.data)
+};
+```
 
 ## OJS.UTIL.LOCALSTORAGE
 
