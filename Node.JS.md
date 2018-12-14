@@ -256,8 +256,7 @@ OJS.world.setTool(4);
 
 ## OJS.PLAYER
 
-<span color="red">Values here is not stable, and can be not be accurate.</span>
-Player values.
+Values here is not stable, and can be not be accurate.
 
 ### OJS.PLAYER.X
 
