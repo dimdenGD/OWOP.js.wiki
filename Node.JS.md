@@ -1,7 +1,7 @@
 # OWOP.js | OJS
 
-The library for using OWOP API in Node.JS!\n
-a
+The library for using OWOP API in Node.JS!
+
 # Documentation
 
 Firstly, we need a main file for our bot.
@@ -52,6 +52,7 @@ OJS has powerful chat features for easy working with it!
 ### OJS.CHAT.SETNICK(NICK)
 
 With this function you can easily set your bot nickname.
+
 *Example:*
 
 ```js
@@ -61,6 +62,7 @@ OJS.chat.setNick('OJS Bot');
 ### OJS.CHAT.TELL(ID, MSG)
 
 You can tell messages to other people.
+
 *Example:*
 
 ```js
@@ -70,6 +72,7 @@ OJS.chat.tell(126, 'TellMessage from OJS!');
 ###  OJS.CHAT.SEND(MSG)
 
 Just send a message to chat!
+
 *Example:*
 
 ```js
@@ -79,6 +82,7 @@ OJS.chat.send('Message from OJS!')
 ### OJS.CHAT.RECVMODIFIER(MSG)
 
 This function made for handling messages. You need to put it to `on_message`.
+
 *Example:*
 
 ```js
@@ -91,6 +95,7 @@ ws.onmessage = function (data) {
 ### OJS.CHAT.FIRSTMESSAGE()
 
 Returns first message.
+
 *Example:*
 
 ```js
@@ -100,6 +105,7 @@ OJS.chat.firstMessage() // <style> ... </style>
 ### OJS.CHAT.LASTMESSAGE()
 
 Returns last message.
+
 *Example:*
 
 ```js
@@ -113,6 +119,7 @@ OJS has interacting features for communicating with OWOP in console.
 ### OJS.INTERACT.INPUT()
 
 This function will make forever-chat-input in Console.
+
 *Example:*
 
 ```js
@@ -131,6 +138,7 @@ await OJS.interact.input(); // You will able to chat in console!
 ### OJS.INTERACT.ASK()
 
 This function is like `OJS.INTERACT.INPUT()` but it runs only 1 time!
+
 *Example:*
 
 ```js
@@ -148,6 +156,7 @@ await OJS.interact.ask(); // Console will ask to send message once.
 ### OJS.INTERACT.CONTROLLER()
 
 This feature will make infinity input that will eval all your code.
+
 *Example:*
 
 ```js
@@ -167,6 +176,7 @@ await OJS.interact.controller(); // Console will ask to type code.
 ### OJS.INTERACT.EVAL()
 
 It's like `OJS.INTERACT.CONTROLLER()` but it will ask you to type code only once.
+
 *Example:*
 
 ```js
@@ -188,6 +198,7 @@ World features!
 ### OJS.WORLD.JOIN(world)
 
 You can join world.
+
 *Example:*
 
 ```js
@@ -198,6 +209,7 @@ OJS.world.join('main');
 ### OJS.WORLD.LEAVE()
 
 You can leave world.
+
 *Example:*
 
 ```js
@@ -207,6 +219,7 @@ OJS.world.leave()
 ### OJS.WORLD.MOVE(X, Y)
 
 This will move your bot cursor. *(Not tileXY, it's worldXY!)*
+
 *Example:*
 
 ```js
@@ -216,6 +229,7 @@ OJS.world.move(999, 999);
 ### OJS.WORLD.SETPIXEL(X, Y, COLOR)
 
 You can place pixels. *(tileXY)*
+
 *Example:*
 
 ```js
@@ -225,6 +239,7 @@ OJS.world.setPixel(0, 0, [0,0,0]);
 ### OJS.WORLD.SETCOLOR(COLOR)
 
 Choose the selected color of bot!
+
 *Example:*
 
 ```js
@@ -248,6 +263,7 @@ List of id-tools:
 9: 'protect'
 ```
 
+
 *Example:*
 
 ```js
@@ -261,6 +277,7 @@ Values here is not stable, and can be not be accurate.
 ### OJS.PLAYER.X
 
 Returns X of Bot *(worldX)*.
+
 *Example:*
 
 ```js
@@ -270,6 +287,7 @@ OJS.player.x // 156
 ### OJS.PLAYER.Y
 
 Returns Y of Bot *(worldY)*.
+
 *Example:*
 
 ```js
@@ -279,6 +297,7 @@ OJS.player.y // 24
 ### OJS.PLAYER.COLOR
 
 Returns selected color of bot.
+
 *Example:*
 
 ```js
@@ -337,6 +356,7 @@ if(!OJS.util.localStorage.isCreated()) {
 ### OJS.UTIL.LOCALSTORAGE.SETITEM(KEY, VALUE)
 
 Default function from browser. Set item to localStorage.
+
 *Example:*
 
 ```js
@@ -346,6 +366,7 @@ OJS.util.localStorage.setItem('a', 'b');
 ### OJS.UTIL.LOCALSTORGE.GETITEM(KEY)
 
 Get item from localStorage.
+
 *Example:*
 
 ```js
@@ -355,6 +376,7 @@ OJS.util.localStorage.getItem('a'); // 'b'
 ### OJS.UTIL.LOCALSTORAGE.REMOVEITEM(KEY)
 
 Remove item from localStorage.
+
 *Example:*
 
 ```js
@@ -364,6 +386,7 @@ OJS.util.localStorage.removeItem('a')
 ### OJS.UTIL.LOCALSTORAGE.CLEARSTORAGE()
 
 Clear everything from localStorage.
+
 *Example:*
 
 ```js
@@ -373,6 +396,7 @@ OJS.util.localStorage.clearStorage()
 ### OJS.UTIL.LOCALSTORAGE.ISCREATED()
 
 Checks is localStorage created. *(true / false)*
+
 *Example:*
 
 ```js
