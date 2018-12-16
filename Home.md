@@ -1,6 +1,10 @@
+![OJSLogo](https://dimden.tk/OJS.png)
+
 # OWOP.js | OJS
 
 The library for using OWOP API in Node.JS!
+
+![OJS](https://img.shields.io/badge/OJS-1.0.3-blue.svg)
 
 # Documentation
 
@@ -18,10 +22,13 @@ ws.onopen = async function () {
   await OJS.chat.setNick('OJS Bot');
   await OJS.interact.controller();
 };
-ws.onmessage = function (data) {
-  msg = data.data;
-  OJS.chat.recvModifier(msg);
-  OJS.util.messageHandler(msg);
+ws.onmessage = function(data) {
+  OJS.chat.recvModifier(data.data)
+  OJS.util.messageHandler(data.data)
+};
+ws.onclose = function () {
+  console.log('[OWOP.js]: Disconnected.')
+  process.exit()
 }
 
 ```
@@ -219,7 +226,7 @@ OJS.world.leave()
 
 ### OJS.WORLD.MOVE(X, Y)
 
-This will move your bot cursor. *(Not tileXY, it's worldXY!)*
+This will move your bot cursor.
 
 *Example:*
 
@@ -295,7 +302,7 @@ Returns Rank of bot.
 
 ### OJS.PLAYER.X
 
-Returns X of Bot *(worldX)*.
+Returns X of Bot
 
 *Example:*
 
@@ -305,7 +312,7 @@ OJS.player.x // 156
 
 ### OJS.PLAYER.Y
 
-Returns Y of Bot *(worldY)*.
+Returns Y of Bot
 
 *Example:*
 
